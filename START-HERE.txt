@@ -1,0 +1,14 @@
+3D HUB: ADMIN EDITS PUBLISH TO EVERYONE (no Cloudflare)
+
+1. Put everything in this folder into a GitHub repo (new repo, "Add file" > "Upload files",
+   drag the CONTENTS of this folder in, keeping the folders as they are, then Commit).
+2. In Netlify: Add new site > Import an existing project > pick that repo. Leave the settings as they are.
+   (Or, if the shop site already exists in Netlify: Site configuration > Build & deploy > Link repository.)
+3. In Netlify: Site configuration > Environment variables > Add a variable
+      Name:  PUBLISH_KEY
+      Value: a long password only you know (this is what you type in admin > Publish live)
+   Then Deploys > Trigger deploy > Deploy site.
+4. Open your shop. Sign in as admin, turn editing on, Publish live, type the key, press Publish.
+   Everyone sees the change on their next visit or refresh.
+
+Check it worked: open  YOUR-SITE/api/config  in a browser. "{}" or settings text means it is live.
